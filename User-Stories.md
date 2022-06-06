@@ -1,7 +1,12 @@
 ## Users
 
-* C: As a new user, I'd like to be able to sign up for an account so that I can start organizing my restaurant and team.
-* R: As a current user, I want to be able to see my teammates and create an order.
+* C: As a new user, I'd like to be able to sign up for an account.
+> * There are four types of users:
+> 1. Farm owner-- this is the owner of the farm who can grant permission to farm staff 
+> 2. Farm staff-- staff of the farm
+> 3. Restaurant owner-- the person who creates the restaurant account. This person can grant permissions to restaurant staff
+> 4. Restaurant staff-- a member of a restaurant team.
+* R: As a current user, I want to be able to see my teammates and profile page.
 * U: As a current user, I'd like to be able to update my profile (contact numbers, address etc).
 
 ## Orders
@@ -19,10 +24,10 @@
 
 A product is simply a good sold by the farm. 
 
-* C: As an admin user, I can create a product.
-* R: As any user I can view a list of products with attributes like price
-* U: As an admin user I can update a product. 
-* D: As an admin user I can delete a product. 
+* C: As a farm user, I can create a product.
+* R: As any user I can view a list of products with attributes like price.
+* U: As a farm user I can update a product. 
+* D: As a farm user I can delete a product. 
 
 ## Invoices
 
