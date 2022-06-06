@@ -26,3 +26,13 @@ D: As an admin user I can delete a product.
 ## Invoices
 
 * Each order will have a button to generate an invoice using easy-invoices npm package.
+
+# Bonus Features
+
+## Follow Products
+
+* As a user I can follow a product to know when it will become active
+
+## Messaging Component
+
+* As a user I can message the farm owner to correspond about my order
