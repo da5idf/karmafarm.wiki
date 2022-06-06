@@ -8,6 +8,7 @@
 ## 2. New account creation, login and demo login
 * Users can sign-un, login, and log out.
 * Visitors can login as a Demo User.
+* New users can create an account.
 * Users can't use any features unless they login or sign-up.
 * Logged in restaurant users are directed to their order history page.
 * Logged in farm users are directed to the product list page.
