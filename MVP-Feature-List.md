@@ -1,0 +1,26 @@
+## User Types
+1. Farm Users
+> * Farm users are responsible for creating and updating products.
+2. Restaurant Users
+> * Restaurant users are able to create and update orders.
+> * The owner account of a restaurant can delete future orders.
+
+## 2. New account creation, login and demo login
+* Users can sign-un, login, and log out.
+* Visitors can login as a Demo User.
+* Users can't use any features unless they login or sign-up.
+* Logged in restaurant users are directed to their order history page.
+* Logged in farm users are directed to the product list page.
+* On logging out, all users are redirected to the splash page.
+
+## 3. Products
+* All users can browse all products the farm offers.
+* Farm users can create and update a product.
+
+# Bonus features
+## Following an item
+* Restaurants can follow items
+* By following an item, restaurants will be notified when an item becomes active.
+
+## Invoice generation
+* Farm users can generate an invoice for an order.
