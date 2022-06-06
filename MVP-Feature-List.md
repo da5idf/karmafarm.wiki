@@ -17,6 +17,10 @@
 * All users can browse all products the farm offers.
 * Farm users can create and update a product.
 
+## 4. Shopping Cart
+
+## 5. Orders
+
 # Bonus features
 ## Following an item
 * Restaurants can follow items
