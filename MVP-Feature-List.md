@@ -1,4 +1,4 @@
-## User Types
+## 1. User Types
 1. Farm Users
 > * Farm users are responsible for creating and updating products.
 2. Restaurant Users
