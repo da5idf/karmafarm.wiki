@@ -18,10 +18,10 @@
 
 A product is simply a good sold by the farm. 
 
-C: As an admin user, I can create a product.
-R: As any user I can view a list of products with attributes like price
-U: As an admin user I can update a product. 
-D: As an admin user I can delete a product. 
+* C: As an admin user, I can create a product.
+* R: As any user I can view a list of products with attributes like price
+* U: As an admin user I can update a product. 
+* D: As an admin user I can delete a product. 
 
 ## Invoices
 
