@@ -11,7 +11,7 @@
 
 ## Orders
 
-* C: As a restaurant user, I can create an order for my restaurant. 
+* C: As a restaurant user, I can create an order for my restaurant. The order will be the restaurant's shopping cart until submitted.
 * R: As a restaurant user, I can view my orders, current and past. 
 * U: As a restaurant user, I can update my current order. 
 * D: As a restaurant user with 'owner' status, I can delete a future order. 
@@ -19,6 +19,12 @@
 ### Order Page
 * An order page will list out each item in the order with price and quantity details.
 * There will be a button to prompt users to add items to their order. This will link to a product list.
+
+## Feedback
+* C: As a restaurant user I can submit feedback about orders or more specifically, about items on an order.
+* R: As a restaurant user I can read all feedback I have given.
+* U: As a restaurant user I can update my feedback.
+* D: As a restaurant user I can delete my feedabck.
 
 ## Products
 
