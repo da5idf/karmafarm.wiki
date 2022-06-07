@@ -14,20 +14,21 @@
 * Logged in farm users are directed to the product list page.
 * On logging out, all users are redirected to the splash page.
 
-## 3. Products
-* All users can browse every product the farm offers.
-* Farm users can create and update a product.
-
-## 4. Shopping Cart
+## 3. Shopping Cart
 * Orders that are not submitted will exist in that restaurant's 'cart'
 
-## 5. Orders
+## 4. Orders
 * Any restaurant user can submit orders.
 * Any restaurant user can update an order.
 * Any restaurant user can delete a future order.
 
-## 6. Feedback
+## 5. Feedback
 * Restaurants can submit feedback on their orders.
+
+## 6. Products
+* All users can browse every product the farm offers.
+* Farm users can create and update a product.
+
 
 # Bonus features
 ## Following an item
